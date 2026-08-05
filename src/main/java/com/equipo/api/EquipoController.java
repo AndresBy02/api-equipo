@@ -21,4 +21,8 @@ public class EquipoController {
     // Rama: feature/tu-nombre
     // ─────────────────────────────────────────────────────────────────
 
+    @GetMapping("/JuanDavidGonzalezOspina")
+    public String saludo() {
+        return "Hola, soy Juan David Gonzalez Ospina y este es mi endpoint.";
+    }
 }
