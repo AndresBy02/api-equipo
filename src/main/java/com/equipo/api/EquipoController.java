@@ -1,7 +1,6 @@
 package com.equipo.api;
 
 import java.util.List;
-
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
@@ -21,10 +20,9 @@ public class EquipoController {
     // Cada integrante del equipo agrega su método en esta sección.
     // Rama: feature/tu-nombre
     // ─────────────────────────────────────────────────────────────────
-    
-    @GetMapping("/Esteban-Lozano")
-    public String saludo() {
-        return "Hola, soy Esteban-Lozano y este es mi endpoint.";
-    }
-    
+    @GetMapping("/diego-laverde")
+public String saludo() {
+    return "Hola, soy Diego Laverde y este es mi endpoint.";
+}
+
 }
